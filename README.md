@@ -19,6 +19,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1089-duplicate-zeros](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/1089-duplicate-zeros) |
 | [1207-unique-number-of-occurrences](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -212,6 +213,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+| [0739-daily-temperatures](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -317,4 +319,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0141-linked-list-cycle) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Ritikpaliwal123/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
