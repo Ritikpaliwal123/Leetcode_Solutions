@@ -2,7 +2,7 @@ class Solution {
     public boolean backspaceCompare(String s, String t) {
         Stack<Character> a=new Stack<>();
         Stack<Character> b=new Stack<>();
-        for(char ch:s.toCharArray()){
+        for( char ch:s.toCharArray()){
             if(ch=='#'){
                 if(!a.isEmpty()){
                     a.pop();
